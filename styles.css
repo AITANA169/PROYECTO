@@ -1,0 +1,21 @@
+body{
+    font-family: Arial, Helvetica, sans-serif; /* para
+     cambiar el tipo de letra */
+     background-color: rgb(12, 99, 150);
+
+     color: rgb(76, 180, 180);
+}
+h1{
+    color: rgb(155, 88, 221);
+    text-align: center;
+}
+
+p{
+    font-size: 50px;
+    columns: #812020;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+}
